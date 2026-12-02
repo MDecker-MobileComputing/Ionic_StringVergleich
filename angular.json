@@ -128,7 +128,7 @@
     "schematicCollections": [
       "@ionic/angular-toolkit"
     ],
-    "analytics": "5908a59e-0c4c-4de4-a4e7-92fe46de22a3"
+    "analytics": false
   },
   "schematics": {
     "@ionic/angular-toolkit:component": {
