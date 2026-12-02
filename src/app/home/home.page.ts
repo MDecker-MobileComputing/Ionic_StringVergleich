@@ -24,5 +24,4 @@ export class HomePage {
 
     await meinAlert.present();
   }
-
 }
