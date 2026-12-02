@@ -67,6 +67,13 @@
             },
             "ci": {
               "progress": false
+            },
+            "github-pages": {
+              "baseHref": "https://mdecker-mobilecomputing.github.io/Ionic_StringVergleich",
+              "outputPath": {
+                "base": "docs",
+                "browser": ""
+              }
             }
           },
           "defaultConfiguration": "production"
@@ -120,7 +127,8 @@
   "cli": {
     "schematicCollections": [
       "@ionic/angular-toolkit"
-    ]
+    ],
+    "analytics": "5908a59e-0c4c-4de4-a4e7-92fe46de22a3"
   },
   "schematics": {
     "@ionic/angular-toolkit:component": {
