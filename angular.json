@@ -69,7 +69,7 @@
               "progress": false
             },
             "github-pages": {
-              "baseHref": "https://mdecker-mobilecomputing.github.io/Ionic_StringVergleich",
+              "baseHref": "https://mdecker-mobilecomputing.github.io/Ionic_StringVergleich/",
               "outputPath": {
                 "base": "docs",
                 "browser": ""
